@@ -7,7 +7,7 @@ layout: null
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#070c1c">
-    <meta name="description" content="Xanders desarrolla aplicaciones para hacer más simple lo cotidiano. Descubre Cotizame y Empleame CV, nuestras apps en desarrollo.">
+    <meta name="description" content="Xanders desarrolla aplicaciones para hacer más simple lo cotidiano. Descubre Cotizame, Empleame CV y Ambientame, nuestras apps en desarrollo.">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_NI">
     <meta property="og:site_name" content="Xanders">
@@ -86,12 +86,16 @@ layout: null
                 <img src="/assets/xanders/empleame-icon.png" width="22" height="22" alt="" aria-hidden="true">
                 <span>Empleame CV</span>
               </button>
+              <button type="button" class="carousel-tab" role="tab" id="tab-ambientame" aria-selected="false" aria-controls="slide-ambientame" tabindex="-1" data-slide="2">
+                <img src="/assets/xanders/ambientame-icon.png" width="22" height="22" alt="" aria-hidden="true">
+                <span>Ambientame</span>
+              </button>
             </div>
             <div class="carousel-arrows">
               <button type="button" class="carousel-arrow" id="carousel-prev" aria-label="Aplicación anterior">
                 <span aria-hidden="true">←</span>
               </button>
-              <span class="carousel-counter" id="carousel-counter" aria-live="polite">1 / 2</span>
+              <span class="carousel-counter" id="carousel-counter" aria-live="polite">1 / 3</span>
               <button type="button" class="carousel-arrow" id="carousel-next" aria-label="Siguiente aplicación">
                 <span aria-hidden="true">→</span>
               </button>
@@ -199,6 +203,36 @@ layout: null
                     </div>
                   </div>
                   <figcaption>Vista ilustrativa de Empleame CV<br>Solo datos ficticios</figcaption>
+                </figure>
+              </article>
+
+              <article class="app-card" id="slide-ambientame" role="tabpanel" aria-labelledby="ambientame-title">
+                <div class="app-copy">
+                  <div class="app-heading">
+                    <img class="app-icon" src="/assets/xanders/ambientame-icon.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+                    <div>
+                      <p class="app-platform">Utilidades y bienestar en Android</p>
+                      <h3 id="ambientame-title">Ambientame</h3>
+                    </div>
+                  </div>
+                  <p class="status"><span aria-hidden="true"></span> En desarrollo</p>
+                  <h4>Tu entorno,<br>a simple vista.</h4>
+                  <p class="app-description">Consulta la temperatura aproximada de tu entorno mediante los sensores de tu teléfono, con una interfaz que cambia de color según el clima, widget para tu pantalla de inicio y modo nocturno con reloj y alarma.</p>
+                  <ul class="app-features">
+                    <li><span aria-hidden="true"></span> Lectura en °C y °F con escala térmica dinámica</li>
+                    <li><span aria-hidden="true"></span> Widget adaptable, burbuja flotante y modo nocturno</li>
+                    <li><span aria-hidden="true"></span> Funciona sin cuenta y guarda tus ajustes en el dispositivo</li>
+                  </ul>
+                  <p class="availability">Estamos preparando su publicación. Aquí encontrarás el enlace a Google Play cuando esté disponible.</p>
+                  <a class="text-link" href="/ambientame/privacidad/">Privacidad de Ambientame</a>
+                </div>
+
+                <figure class="app-preview">
+                  <div class="preview-grid" aria-hidden="true"></div>
+                  <div class="phone-frame">
+                    <img src="/assets/xanders/ambientame-screen.png" width="576" height="1248" alt="Pantalla real de Ambientame: temperatura estimada de 28.8 °C en estado cálido, barra térmica, reloj en vivo y tarjeta de estimación ambiental." loading="lazy" decoding="async">
+                  </div>
+                  <figcaption>Vista real de una versión en desarrollo<br>Lectura tomada en dispositivo de prueba</figcaption>
                 </figure>
               </article>
             </div>

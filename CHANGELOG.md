@@ -5,6 +5,8 @@ generado y no forma parte de las páginas publicadas.
 
 ## 2026-12-08
 
+- Se añadió Ambientame al carrusel de aplicaciones de la portada (`index.html`) con su
+  captura en `/assets/xanders/ambientame-screen.png`.
 - Se añadió la política de privacidad de Ambientame en `/ambientame/privacidad/` y se
   enlazó desde `/privacidad/` junto con su ícono en `/assets/xanders/ambientame-icon.png`.
 
