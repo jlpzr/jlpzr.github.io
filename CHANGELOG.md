@@ -3,6 +3,11 @@
 Registro interno de cambios del repositorio. Este archivo se excluye del sitio
 generado y no forma parte de las páginas publicadas.
 
+## 2026-12-08
+
+- Se añadió la política de privacidad de Ambientame en `/ambientame/privacidad/` y se
+  enlazó desde `/privacidad/` junto con su ícono en `/assets/xanders/ambientame-icon.png`.
+
 ## 2026-11-27
 
 - Se añadió el menú desplegable “Apps” con acceso al centro de Cotizame.

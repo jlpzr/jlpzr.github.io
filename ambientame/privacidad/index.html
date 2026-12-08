@@ -1,0 +1,110 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ambientame consulta sensores locales del dispositivo y guarda tus preferencias en el teléfono sin requerir cuenta. Conoce cómo se tratan los datos, permisos y anuncios.">
+    <meta name="theme-color" content="#070c1c">
+    <link rel="canonical" href="https://xanders.me/ambientame/privacidad/">
+    <link rel="icon" href="/assets/xanders/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/xanders/site.css?v=9">
+    <title>Política de privacidad — Ambientame | Xanders</title>
+    {% include gtm-head.html %}
+  </head>
+  <body id="inicio">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header wrap">
+      <a class="brand" href="/#inicio" aria-label="Xanders, inicio">
+        <img src="/assets/xanders/logo.svg" width="60" height="37" alt="">
+        <span>Xanders<span class="brand-dot">.</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <details class="nav-dropdown">
+          <summary>Apps</summary>
+          <div class="nav-dropdown-menu">
+            <a href="/#aplicaciones">Todas las apps</a>
+            <a href="/apps/cotizame/">Cotizame</a>
+          </div>
+        </details>
+        <a href="/#nosotros">Sobre Xanders</a>
+        <a href="/privacidad/">Privacidad</a>
+        <a class="nav-contact" href="/#contacto">Hablemos</a>
+      </nav>
+    </header>
+
+    <main class="policy-page section wrap" id="contenido" tabindex="-1">
+      <a class="policy-back-link" href="/privacidad/">← Todas las políticas de privacidad</a>
+
+      <header class="policy-header" aria-labelledby="policy-title">
+        <p class="eyebrow">Ambientame · Android</p>
+        <h1 id="policy-title">Política de privacidad</h1>
+        <p class="policy-summary">Ambientame consulta sensores locales de tu dispositivo y guarda tus preferencias en el propio teléfono sin requerir cuenta. La aplicación integra Google Mobile Ads (AdMob) para mostrar anuncios nativos y recompensados opcionales.</p>
+      </header>
+
+      <div class="policy-document">
+        <section class="policy-section" aria-labelledby="responsable-title">
+          <h2 id="responsable-title">Responsable y contacto</h2>
+          <p>La organización responsable de Ambientame es Xanders, que opera en Nicaragua. Para consultas sobre esta política, seguridad o privacidad, escribe a:</p>
+          <p><a href="mailto:soporte.xanders@gmail.com">soporte.xanders@gmail.com</a></p>
+        </section>
+
+        <section class="policy-section" aria-labelledby="informacion-title">
+          <h2 id="informacion-title">Información que utiliza y guarda la app</h2>
+          <p>Ambientame no solicita datos personales identificables ni requiere crear una cuenta. Para funcionar, utiliza y almacena únicamente información técnica y preferencias locales en tu dispositivo:</p>
+          <p><strong>Lecturas locales de sensores:</strong> temperatura, nivel de carga, estado de conexión y salud de la batería mediante <code>BatteryManager</code>, así como lecturas del sensor físico de temperatura ambiental (<code>TYPE_AMBIENT_TEMPERATURE</code>) cuando el hardware del dispositivo lo incluye. Estas lecturas se procesan en tiempo real y no se envían a servidores de Xanders.</p>
+          <p><strong>Preferencias locales (Jetpack DataStore):</strong> unidad de temperatura (°C o °F), intervalos térmicos personalizados, activación de estimación ambiental, modo de simulación, formato de reloj (12 o 24 horas), horarios del modo nocturno y brillo extra atenuado, configuración de alarma despertador, estado de la burbuja flotante, opción de pantalla siempre encendida, tema nocturno seleccionado y temas desbloqueados.</p>
+        </section>
+
+        <section class="policy-section" aria-labelledby="uso-title">
+          <h2 id="uso-title">Uso y almacenamiento</h2>
+          <p>La información se utiliza exclusivamente en tu dispositivo para estimar y mostrar la temperatura ambiental, actualizar el widget de pantalla de inicio, gestionar alarmas despertador, operar la burbuja flotante de temperatura y recordar tus ajustes visuales. No existe sincronización en la nube ni inicio de sesión.</p>
+        </section>
+
+        <section class="policy-section" aria-labelledby="permisos-title">
+          <h2 id="permisos-title">Permisos del dispositivo</h2>
+          <p><strong>Mostrar sobre otras aplicaciones y servicio en primer plano:</strong> se utilizan únicamente si activas la burbuja flotante de temperatura sobre la pantalla.</p>
+          <p><strong>Alarmas exactas, vibración y evitar suspensión:</strong> permiten programar y hacer sonar la alarma despertador a la hora configurada y ofrecer respuesta háptica.</p>
+          <p><strong>Notificaciones:</strong> permiten mostrar la notificación persistente requerida por el servicio en primer plano de la burbuja flotante y las alertas de alarma.</p>
+          <p><strong>Internet y estado de red:</strong> se utilizan para cargar anuncios de Google Mobile Ads (AdMob).</p>
+        </section>
+
+        <section class="policy-section" aria-labelledby="conexiones-title">
+          <h2 id="conexiones-title">Publicidad y servicios externos</h2>
+          <p>Ambientame no envía tus lecturas de sensores ni tus preferencias a servidores propios de Xanders. Sin embargo, integra <strong>Google Mobile Ads (AdMob)</strong> (Google LLC) para mostrar anuncios nativos en menús secundarios y anuncios recompensados opcionales que permiten desbloquear temas adicionales del modo nocturno.</p>
+          <p>Google AdMob puede recopilar, compartir y tratar de forma cifrada en tránsito (HTTPS) datos técnicos del dispositivo —como identificadores de publicidad, dirección IP (ubicación aproximada), interacciones con anuncios, registros de fallos y diagnósticos de rendimiento— conforme a la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de Google</a>.</p>
+        </section>
+
+        <section class="policy-section" aria-labelledby="proteccion-title">
+          <h2 id="proteccion-title">Seguridad y protección de la información</h2>
+          <p>Las preferencias guardadas localmente mediante Jetpack DataStore no cuentan con cifrado propio de la aplicación. Su protección depende del aislamiento de aplicaciones de Android y de las medidas de seguridad de tu dispositivo, como el bloqueo de pantalla. Ninguna medida debe considerarse absoluta si el dispositivo está desbloqueado, comprometido o compartido.</p>
+          <p>La aplicación tiene habilitada la copia de seguridad estándar de Android (<code>allowBackup</code>), por lo que el sistema operativo puede incluir tus preferencias locales en copias de seguridad o transferencias de dispositivo según tu configuración de Android.</p>
+        </section>
+
+        <section class="policy-section" aria-labelledby="conservacion-title">
+          <h2 id="conservacion-title">Conservación y eliminación</h2>
+          <p>Las preferencias permanecen en el dispositivo mientras estén guardadas en la app. Puedes modificarlas desde los ajustes de Ambientame, borrar los datos de almacenamiento desde la configuración de Android o desinstalar la aplicación. Ten en cuenta que Android podría restaurar preferencias incluidas en una copia de seguridad del sistema según tu configuración.</p>
+        </section>
+
+        <section class="policy-section" aria-labelledby="cambios-title">
+          <h2 id="cambios-title">Cambios a esta política</h2>
+          <p>Si cambian las funciones, permisos o prácticas de datos de Ambientame, esta política podrá actualizarse. La fecha indicada al final identifica la versión vigente.</p>
+        </section>
+
+        <p class="policy-updated">Última actualización: 8 de diciembre de 2026</p>
+      </div>
+    </main>
+
+    <footer class="site-footer wrap">
+      <a class="brand footer-brand" href="/#inicio" aria-label="Xanders, volver al inicio">
+        <img src="/assets/xanders/logo.svg" width="48" height="30" alt="">
+        <span>Xanders<span class="brand-dot">.</span></span>
+      </a>
+      <span class="footer-note">© 2026 Xanders. Hecho en Nicaragua.</span>
+      <a class="footer-privacy" href="/privacidad/">Políticas de privacidad</a>
+    </footer>
+  </body>
+</html>
